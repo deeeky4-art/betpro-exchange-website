@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://YOUR-DOMAIN/index.html</loc></url>
-<url><loc>https://YOUR-DOMAIN/download.html</loc></url>
-<url><loc>https://YOUR-DOMAIN/deposit-guide.html</loc></url>
-<url><loc>https://YOUR-DOMAIN/withdrawal-guide.html</loc></url>
-<url><loc>https://YOUR-DOMAIN/create-account.html</loc></url>
-<url><loc>https://YOUR-DOMAIN/login-help.html</loc></url>
-<url><loc>https://YOUR-DOMAIN/faq.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/index.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/download.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/deposit-guide.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/withdrawal-guide.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/create-account.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/login-help.html</loc></url>
+<url><loc>https://betpro-exchange-website.vercel.app/faq.html</loc></url>
 </urlset>
