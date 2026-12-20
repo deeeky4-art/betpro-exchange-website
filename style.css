@@ -226,3 +226,8 @@ footer{border-top:1px solid var(--line);background:rgba(4,9,17,.88);backdrop-fil
 }
 
 .phone-img{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55))}
+
+/* Option C hero: glow ring behind phone */
+.scene::before{content:"";position:absolute;left:50%;top:50%;width:min(560px,92vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(45,230,160,.45);box-shadow:0 0 60px rgba(45,230,160,.35),inset 0 0 60px rgba(45,230,160,.18);pointer-events:none}
+.scene::after{content:"";position:absolute;left:50%;top:50%;width:min(440px,78vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(45,230,160,.22),transparent 65%);pointer-events:none}
+.phone3d{z-index:2}
